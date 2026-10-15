@@ -36,3 +36,12 @@ First prototype with Waveshare rp2350 pi-zero + HCT541 buffer and 330 Ohms resis
   </a>
 </p>
 
+### Video - EGA 640x350 & 320x200
+
+<p align="center">
+  <a href="https://youtu.be/i2JFDWbc2A4?si=gCR9UZFhBQu5bc1N">
+    <img width="80%" src="https://img.youtube.com/vi/i2JFDWbc2A4/hqdefault.jpg">
+    <br>
+  </a>
+</p>
+
